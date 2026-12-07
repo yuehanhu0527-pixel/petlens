@@ -170,3 +170,11 @@ The article collection and embedding-generation scripts are included for impleme
 ## Acknowledgments
 
 PetLens uses research articles indexed by Europe PMC / PubMed Central and relies on open-source Python libraries for text processing and retrieval. Scientific findings belong to their original authors and publishers; consult each linked article for its complete citation and license details.
+
+## Software Usage Tutorial
+
+A video demonstration of PetLens is available on Illinois Media Space:
+
+[Watch the PetLens Software Usage Tutorial](https://mediaspace.illinois.edu/media/t/1_p4erp21w)
+
+The tutorial demonstrates the project structure, software startup, natural-language search, category filtering, retrieval results, and evaluation metrics.
